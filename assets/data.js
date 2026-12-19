@@ -70,10 +70,10 @@ window.PORTFOLIO = {
         { phase: 'Phase 5', title: 'Test-tank trials - July 2026', detail: 'Ran characterization trials on swimming behavior using simple pectoral fin actuations.' },
         { phase: 'Phase 6', title: 'Waterproofing Mechanics - Nov:Dec 2026', detail: 'Earlier methods of waterproofing involved a coat of silicone-epoxy, which interfered with pectoral fin actuation at the shoulders. Redesigned the chassis to function with a sealed drybox and a flooded wetbox with open shoulder joints.' },
         { phase: 'Phase 7', title: 'Electrical Redesign - Sep:Oct 2026', detail: 'Reworking the electrical system to handle more power, switch to a brushless motor, improve sensors, and improve communications. ' },
-      ],
+      ], 
       reports: [
         {title: 'Spring 2026 Independent Study Report', file: 'files/Functional_Enhancement_of_a_Bio_Inspired_Flying_Fish_Robotic_Model_Organism.pdf', pages: '34 pages', size: 'PDF'  },
-        {title: 'Fall 2026 Thesis Mid-year Report', file: 'files/Fins_and_Wings__Designing_a_Bio_Inspired_Flying_Fish_Robotic_Model_Organism.pdf', pages: '31 pages', size: 'PDF' }
+        {title: 'Fall 2026 Thesis Mid-Year Report', file: 'files/Fins_and_Wings__Designing_a_Bio_Inspired_Flying_Fish_Robotic_Model_Organism.pdf', pages: '31 pages', size: 'PDF' }
       ],
       
       gallery: [
