@@ -42,12 +42,12 @@ window.PORTFOLIO = {
       index: '01',
       title: 'Bioinspired Flying Fish RMO (In Progress)',
       summary:
-        'A Robotic Model Organism (RMO) inspired by Exocotidae flying fish, able to swim in 3 DOF, actuate pectoral fins in 2 DOF, and remotely transmit live telemetry data for experimental analysis.',
+        'A Robotic Model Organism (RMO) inspired by Exocotidae flying fish, able to swim in 3 DOF, actuate pectoral fins in 2 DOF, and transmit live telemetry data for experimental analysis.',
       image: 'images/flying-fish/FishOpen.jpg',
       tags: ['Bioinspired', 'Mechatronics', 'Controls', 'Custom PCB', 'CAD'],
       specs: [
         { label: 'Modes', value: 'Swim / Taxi / Glide' },
-        { label: 'Components', value: 'Custom PCB, DC & Servo Motors, 6 DoF IMU, FPC Antenna' },
+        { label: 'Components', value: 'Custom PCBs, Servo & Brushless DC Motors, 9 DoF IMU, FPC Antenna, RS-422 Communication' },
         { label: 'Microcontroller', value: 'ESP32 S3' },
       ],
       timeline: 'Feb 2026 - Present · Research project',
@@ -68,11 +68,12 @@ window.PORTFOLIO = {
         { phase: 'Phase 3', title: 'Test-tank trials - May 2026', detail: 'Ran repeated swimming trials to characterize RMO swim speed and stability.' },
         { phase: 'Phase 4', title: 'Pectoral fin deployment - June:July 2026', detail: 'Designed and built deployable pectoral fins with TPU rays and silicon membranes. Servo-driven fishing line tendons actuate ray flexion.' },
         { phase: 'Phase 5', title: 'Test-tank trials - July 2026', detail: 'Ran characterization trials on swimming behavior using simple pectoral fin actuations.' },
-        { phase: 'Phase 6', title: 'Taxiing Build - Sep:Dec 2026', detail: 'Current work, updating design to be capable of accelerating into biorelevant taxiing behavior.' },
+        { phase: 'Phase 6', title: 'Waterproofing Mechanics - Nov:Dec 2026', detail: 'Earlier methods of waterproofing involved a coat of silicone-epoxy, which interfered with pectoral fin actuation at the shoulders. Redesigned the chassis to function with a sealed drybox and a flooded wetbox with open shoulder joints.' },
+        { phase: 'Phase 7', title: 'Electrical Redesign - Sep:Oct 2026', detail: 'Reworking the electrical system to handle more power, switch to a brushless motor, improve sensors, and improve communications. ' },
       ],
       reports: [
-        {title: 'Spring 2026 Design & Trial Report', file: 'files/Functional_Enhancement_of_a_Bio_Inspired_Flying_Fish_Robotic_Model_Organism.pdf', pages: '34 pages', size: 'PDF'  },
-        {title: 'Fall 2026 Thesis Update Report', file: 'files/Fins_and_Wings__Designing_a_Bio_Inspired_Flying_Fish_Robotic_Model_Organism.pdf', pages: '31 pages', size: 'PDF' }
+        {title: 'Spring 2026 Independent Study Report', file: 'files/Functional_Enhancement_of_a_Bio_Inspired_Flying_Fish_Robotic_Model_Organism.pdf', pages: '34 pages', size: 'PDF'  },
+        {title: 'Fall 2026 Thesis Mid-year Report', file: 'files/Fins_and_Wings__Designing_a_Bio_Inspired_Flying_Fish_Robotic_Model_Organism.pdf', pages: '31 pages', size: 'PDF' }
       ],
       
       gallery: [
@@ -82,12 +83,12 @@ window.PORTFOLIO = {
         { src: 'images/flying-fish/FullCircuit2.jpg', caption: "First prototype's circuit schematics for PCB and hard disconnect switch using magnetic-sensitive reed switch and MOSFET." },
         { src: 'images/flying-fish/PCB_Good2.png', caption: 'First prototype\'s PCB Gerber rendering, includes feedback moderated voltage regulator and motor driver circuitry.' },
         { src: 'images/flying-fish/FishTracker.jpg', caption: 'Tracked swimming gait path at 2Hz speed.' },
-        { src: 'images/flying-fish/WetboxDesign.png', caption: 'Fall 2026: Design of improved waterproofing system for the upgraded prototype, replacing the outer silicon coating with an inner drybox and open-water pectoral joint. ' },
+        { src: 'images/flying-fish/WetboxDesign.png', caption: 'Fall 2026: Design of improved waterproofing system for the upgraded prototype, replacing the outer silicone-epoxy coating with an inner drybox and open-water pectoral joint. ' },
         { src: 'images/flying-fish/Resin1.jpg', caption: 'Resin printed fuselage is waterproof, an upgrade over the porous PLA previously used.' },
         { src: 'images/flying-fish/CADSeeThrough.png', caption: 'CAD model showing the design of upgraded prototype, with stacked circuit boards nestled in the drybox and the improved brushless motor. ' },
         { src: 'images/flying-fish/PCB_CB_Schematic.png', caption: 'New power board circuit diagram, pulling 15V down to 5V for the MCU, servos, and sensors. Heavy decoupling caps prevent voltage sag in the lines.' },
         { src: 'images/flying-fish/PCB_CB_3D.png', caption: 'Power board Gerber rendering. Note the compact form of the TPSM63606 DC/DC Converter.' },
-        { src: 'images/flying-fish/PCB_XB_Schematic.png', caption: 'New logic board circuit diagram, taking 5V from the power board to run the MCU, IMU, pectoral fin servos, and a MAX3488 transceiver translating UART to RS-422 for communication over the long tether.' },
+        { src: 'images/flying-fish/PCB_XB_Schematic.png', caption: 'New logic board circuit diagram, taking 5V from the power board to run the MCU, 9-axis IMU, pectoral fin servos, and a MAX3488 transceiver translating UART to RS-422 for communication over the long tether.' },
         { src: 'images/flying-fish/PCB_XB_3D.png', caption: 'Logic board Gerber rendering. The IMU and data cable plug into the JST connectors.' },
         { src: 'images/flying-fish/PCB_XB_3D_Back.png', caption: 'Underside view of the logic board. Both servos and the PWM control for the brushless motor attach to compact pins on the underside of the PCB.' },
       ],
