@@ -155,8 +155,11 @@ window.PORTFOLIO = {
       gallery: [
         { src: 'images/sat/CAD1.png', caption: 'CREO Top Assembly CAD of TigerCub.' },
         { src: 'images/sat/CAD2.png', caption: 'A look into the current belly of the beast. From top to bottom are the Coms, EPS, and OBC modules.' },
-        { src: 'images/sat/BurnWireSchematicV1.png', caption: 'Simple burn wire PCB schematic with triple-MOSFET inhibits.' },
-        { src: 'images/sat/PCBV1_2.png', caption: 'PCB Layout of burn wire board.' },
+        { src: 'images/sat/Candace5.1PayloadLocation.png', caption: 'Hightlighted is the payload board, to be replaced by the deployable retroreflector to meet FAA radar cross-section specifications. The burn wire mechanism must fit within its established envelope in TigerCub.' },
+        { src: 'images/sat/BurnwireSim2.png', caption: 'Ideal simulation of the burn wire circuit, used to calulate power dissipated by resistive elements including the nichrome wire itself. Parallel resistors in series with the wire allow for nichrome wire output adjustment.' },
+        { src: 'images/sat/BurnwirePCBSchematic2.png', caption: 'Simple burn wire PCB schematic with triple-MOSFET inhibits.' },
+        { src: 'images/sat/PCBFixed.png', caption: 'PCB Layout of burn wire board.' },
+        { src: 'images/sat/TestingSerup.jpg', caption: 'Verification setup of burn wire board against nylon wire at light tension. Arduino program cycles through all combinations of inhibit activation to verify functionality and safety.' },
         { src: 'images/sat/DynoSSAT.png', caption: 'PCB Layout of updated EPS board. Passive component values were adjusted, pads were reshaped for manufacturing tolerances, and some minor rerouting helped tune the EPS for our purposes.' },
         { src: 'images/sat/DynoSSAT Render.png', caption: '3D Render of updated EPS board.' },
       ],
