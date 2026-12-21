@@ -151,7 +151,7 @@ window.PORTFOLIO = {
         { phase: 'Current Work', title: 'Powerstack Inhibits', detail: "Adding MOSFET inhibits into the power stack to meet electrical safety standards during launch. Rerouting power distribution to inhibit EPS power before OBC." },
         { phase: 'Next Steps', title: 'Scientific Payload', detail: 'Finalizing design and assembling BitFlipper module.' },
       ],
-      report: { title: 'N/A', file: 'reports/pocketqube-satellite.pdf', pages: '0 pages', size: 'PDF' },
+      report: { title: 'Burnwire Verification Report', file: 'files/MAE_348__Burnwire_PCB_Interim_Report.pdf', pages: '26 pages', size: 'PDF' },
       gallery: [
         { src: 'images/sat/CAD1.png', caption: 'CREO Top Assembly CAD of TigerCub.' },
         { src: 'images/sat/CAD2.png', caption: 'A look into the current belly of the beast. From top to bottom are the Coms, EPS, and OBC modules.' },
